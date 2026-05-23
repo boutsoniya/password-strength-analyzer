@@ -1,0 +1,2 @@
+# This project relies entirely on the Python Standard Library (No external packages required).
+# Built-in modules used: hashlib, secrets, string, math
